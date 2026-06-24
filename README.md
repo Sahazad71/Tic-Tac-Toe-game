@@ -42,7 +42,7 @@ tic-tac-toe/
 Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/tic-tac-toe-game.git
+git clone https://github.com/Sahazad71/tic-tac-toe-game.git
 ```
 
 Open the project folder:
@@ -62,7 +62,7 @@ index.html
 GitHub Pages:
 
 ```
-https://YOUR_USERNAME.github.io/tic-tac-toe-game/
+https://Sahazad71.github.io/tic-tac-toe-game/
 ```
 
 ## 📈 Future Improvements
@@ -77,7 +77,7 @@ https://YOUR_USERNAME.github.io/tic-tac-toe-game/
 
 Sahazad Khan
 
-GitHub: https://github.com/YOUR_USERNAME
+GitHub: https://github.com/Sahazad71
 
 ---
 
